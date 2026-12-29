@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi ;Don't be shy go ahead :)👋
 
 <!--
 **MOHRIZZZ/MOHRIZZZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
