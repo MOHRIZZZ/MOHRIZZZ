@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### 🏅 Badges
+
+<a href="https://cloud.layer5.io/user/70c24ace-7c42-4f4c-abbc-b9c15d260423?tab=badges&badge=first-design"><img width="175" height="252" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="Design Pioneer badge" /></a>
+<br />
+<sup><a href="https://badges.layer5.io">Get your own badge</a></sup>
